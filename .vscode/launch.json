@@ -1,0 +1,17 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug (LLDB)",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${command:cmake.launchTargetPath}",
+      "args": [],
+      "cwd": "${workspaceFolder}",
+      "terminal": "console",
+      "env": {
+        "Path": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:Path}"
+      }
+    }
+  ]
+}

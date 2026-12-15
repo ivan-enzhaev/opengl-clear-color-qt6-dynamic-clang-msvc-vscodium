@@ -1,0 +1,21 @@
+{
+  "cmake.useCMakePresets": "always",
+  "cmake.copyCompileCommands": "${workspaceFolder}/compile_commands.json",
+  "cmake.environment": {
+    "PATH": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:PATH}"
+  },
+  "cmake.debugConfig": {
+    "env": {
+      "PATH": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:PATH}"
+    }
+  },
+  "terminal.integrated.env.windows": {
+    "PATH": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:PATH}"
+  },
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "clangd.arguments": [
+    "--background-index",
+    "--clang-tidy",
+    "--header-insertion=never"
+  ]
+}
