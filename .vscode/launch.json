@@ -10,7 +10,7 @@
       "cwd": "${workspaceFolder}",
       "terminal": "console",
       "env": {
-        "Path": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:Path}"
+        "path": "C:\\Qt\\6.12.1_dynamic_clang_msvc\\bin;${env:Path}"
       }
     }
   ]
